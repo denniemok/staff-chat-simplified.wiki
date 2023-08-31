@@ -1,4 +1,6 @@
-This is a minimalist plugin with exactly one function: staff chat. Nothing fancy or complicated is involved. It only does the simplest task you ask for, and hence the performance. <br>
+This is a lightweight plugin with exactly one function: facilitates staff communication in-game with a designated chat channel. Nothing fancy or complicated is involved. What it does is only the simplest task you ever ask for, hence the performance and size.
+
+Heavily inspired by [Staff Chat](https://www.spigotmc.org/resources/staff-chat.17706/), this version, however, is much more simplified and straightforward and is developed using a minimalist approach. <br>
 
 <hr>
 
