@@ -1,5 +1,5 @@
-* `/sc <message>` - (staffchat.use) - Send a message in staff chat. <br>
-* `/sct` - (staffchat.use) - Enable or disable chat mode in staff chat. <br>
+* `/sc <message>` - (staffchat.use) - Send a message in staff chat.
+* `/sct` - (staffchat.use) - Enable or disable chat mode in staff chat.
 * `/screload` - (staffchat.reload) - Reload config.
 
 <hr>
